@@ -1,0 +1,628 @@
+Regional Sales Report - Q4 (internal draft)
+
+Order Date,Region,Product,Retailer,Units Sold,Sales,Operating Profit
+2024-08-06,WEST,Street Footwear,Walmart,76,"$2,545.60",1141.47
+2024-10-30,northeast ,Apparel,Amazon,115,"$4,417.02",2038.73
+2024-08-27,South,Street Footwear,Amazon,323,"$15,393.22",7601.74
+2024-09-25,SOUTH,Street Footwear,Amazon,384,"$25,131.78",11495.88
+2024-09-12,South,Apparel,Foot Locker,99,"$4,452.27",2263.06
+2024-04-11,Northeast,Street Footwear,Kohl's,388,"$21,453.17",10635.47
+2024-08-26,Southeast,Street Footwear,Foot Locker,347,"$21,712.08",8356.88
+2024-09-06,West,Athletic Footwear,Kohl's,164,"$6,795.13",2047.56
+2024-06-02,South,Street Footwear,Foot Locker,57,"$3,312.12",1327.49
+2024-10-15,West,Street Footwear,Kohl's,73,"$2,270.54",817.7
+2023-05-21,West,Street Footwear,Foot Locker,69,"$4,310.72",1992.57
+2024-12-08,northeast ,Athletic Footwear,Foot Locker,92,"$4,939.83",1703.09
+2024-03-01,Midwest,Apparel,Foot Locker,274,"$10,861.44",3912.91
+2023-11-29,South,Street Footwear,Walmart,180,"$9,210.34",4345.8
+2023-02-04,Midwest,Accessories,Foot Locker,218,"$3,898.84",-467.86
+2023-08-07,Midwest,Athletic Footwear,Foot Locker,142,"$10,774.71",3997.24
+2024-03-01,WEST,Accessories,Foot Locker,163,"$3,640.38",396.97
+2023-12-21,South,Apparel,Foot Locker,124,"$5,612.74",2350.04
+2024-01-25,SOUTHEAST,Street Footwear,Walmart,360,"$21,964.60",10293.27
+2023-08-05,Midwest,Street Footwear,Kohl's,257,"$13,603.43",5060.57
+2023-03-12,WEST,Street Footwear,Walmart,46,"$2,772.39",1352.75
+2023-10-28,Southeast,Athletic Footwear,Foot Locker,114,"$6,421.54",2132.04
+2023-06-05, West,Accessories,Foot Locker,399,"$7,514.22",2483.61
+2024-04-01,West,Street Footwear,Foot Locker,141,"$6,337.06",3319.53
+2024-06-26,Northeast,Athletic Footwear,Walmart,122,"$7,573.44",2733.12
+2024-10-16,south ,Street Footwear,Kohl's,367,N/A,8004.0
+2024-06-11,South,Street Footwear,Walmart,318,"$16,123.37",7564.33
+2024-04-26,West,Street Footwear,Foot Locker,242,"$13,060.27",4673.85
+2023-08-09,Midwest,Apparel,Amazon,11,$442.25,135.09
+2024-12-10,West,Street Footwear,Walmart,263,"$7,256.96",3106.25
+2024-10-31,West,Street Footwear,Amazon,160,"$5,355.70",2661.21
+2024-01-25,Northeast,Apparel,Walmart,253,"$9,044.56",2837.8
+2023-03-21,West,Apparel,Kohl's,5,$205.69,76.95
+2024-06-13,NORTHEAST,Street Footwear,Kohl's,57,"$3,142.91",1372.72
+2023-12-21,West,Apparel,Foot Locker,175,"$5,787.66",1924.77
+2024-12-08,midwest ,Street Footwear,Kohl's,288,"$13,877.24",6675.33
+2024-04-04,west ,Street Footwear,Foot Locker,283,"$16,785.03",7049.38
+2024-04-10,WEST,Apparel,Walmart,210,"$7,683.27",2759.79
+2024-04-13,South,Street Footwear,Walmart,215,"$14,148.90",7226.31
+2024-05-05,West,Street Footwear,Walmart,100,"$4,982.61",2302.71
+2024-10-24,Midwest,Street Footwear,Kohl's,284,"$18,367.10",10423.12
+2023-03-01,west ,Apparel,?,41,"$1,921.77",731.82
+2023-05-17,west ,Street Footwear,Amazon,40,"$1,897.93",1031.18
+2024-02-20,West,Athletic Footwear,Amazon,7,$524.61,186.45
+2024-10-05,south ,Street Footwear,Foot Locker,68,"$4,349.10",1624.23
+2024-05-30,west ,Athletic Footwear,Foot Locker,296,"$22,206.29",5702.95
+2024-02-14,SOUTHEAST,Street Footwear,Foot Locker,256,"$15,298.34",7872.67
+2023-06-30,West,Accessories,Foot Locker,292,"$6,019.73",510.69
+2024-12-18,West,Street Footwear,Kohl's,54,"$1,378.66",675.87
+2024-11-26,West,Athletic Footwear,Walmart,184,N/A,3137.87
+2023-10-29,South,Accessories,Walmart,39,$761.18,104.19
+2023-05-16,South,Apparel,Foot Locker,28,"$1,192.28",558.65
+2023-05-21,Northeast,Street Footwear,Kohl's,,"$10,498.05",5192.15
+2024-10-19,WEST,Street Footwear,Foot Locker,308,"$10,324.77",4293.36
+2024-04-08,Midwest,Street Footwear,Amazon,19,$885.44,304.47
+2024-01-07,South,Street Footwear,Amazon,303,"$13,556.35",5729.34
+2023-11-18,Midwest,Apparel,Walmart,231,"$10,854.03",4940.69
+2023-03-28,south ,Accessories,Foot Locker,231,"$5,642.58",533.36
+2024-07-13,MIDWEST,Athletic Footwear,Kohl's,286,"$20,627.72",7975.58
+2024-07-12,Northeast,Street Footwear,Foot Locker,168,"$10,473.61",4816.93
+2024-03-06,Midwest,Accessories,Amazon,19,$354.25,-42.51
+2023-02-16,SOUTHEAST,Apparel,Foot Locker,153,"$5,157.19",1861.8
+2024-07-30,West,Athletic Footwear,Kohl's,251,"$8,450.26",3650.46
+2024-05-25,South,Athletic Footwear,Walmart,394,"$28,541.81",11428.44
+2023-04-06,Midwest,Athletic Footwear,Kohl's,81,"$6,117.35",1913.55
+2023-08-06,Northeast,Athletic Footwear,Walmart,393,"$20,962.63",6923.63
+2023-10-04,Southeast,Accessories,Kohl's,155,"$3,014.50",742.4
+2024-08-29,Southeast,Athletic Footwear,Foot Locker,256,"$16,972.63",6960.77
+2023-11-17,MIDWEST,Apparel,Walmart,74,"$2,449.67",742.68
+2023-06-18,Northeast,Apparel,Kohl's,227,"$8,213.89",2023.16
+2024-09-06,West,Street Footwear,Kohl's,,N/A,1436.34
+2024-12-16, Northeast,Street Footwear,Foot Locker,37,"$1,634.30",768.04
+2024-11-24, South,Apparel,Kohl's,185,"$7,892.45",1862.82
+2023-01-04,Northeast,Street Footwear,Amazon,322,"$20,660.45",8276.59
+2023-03-31,northeast ,Street Footwear,Kohl's,91,"$4,194.30",2187.06
+2024-02-25,West,Street Footwear,Kohl's,263,"$11,683.10",3279.56
+2024-07-06, West,Street Footwear,Walmart,387,"$12,111.59",5804.5
+2023-12-07,South,Street Footwear,Kohl's,296,"$13,365.15",6014.48
+2023-05-02,West,Accessories,?,198,"$4,475.09",891.1
+2023-01-09,Northeast,Street Footwear,Walmart,,"$20,262.04",7646.28
+2024-06-10,West,Athletic Footwear,Foot Locker,8,$268.41,87.24
+2024-10-01,Midwest,Street Footwear,Kohl's,11,N/A,266.69
+2023-09-09,West,Apparel,Walmart,146,N/A,1968.95
+2023-04-28,West,Street Footwear,Amazon,344,"$17,256.57",6212.18
+2023-08-24,West,Apparel,Walmart,171,"$6,498.06",1889.62
+2024-02-08,South,Street Footwear,Kohl's,244,"$16,033.84",5724.25
+2024-09-10,Southeast,Street Footwear,Walmart,290,"$15,396.28",8616.36
+2024-08-28,West,Athletic Footwear,Kohl's,309,"$12,205.36",4456.49
+2024-08-29, West,Street Footwear,Amazon,363,"$9,165.49",2967.9
+2024-03-10,West,Apparel,Walmart,395,"$14,543.08",5819.9
+2023-06-15,Northeast,Street Footwear,Amazon,267,"$14,103.93",8294.48
+2023-05-20,South,Apparel,Amazon,245,"$8,331.58",2726.38
+2024-04-03, West,Street Footwear,Foot Locker,242,"$11,362.02",5551.2
+2023-07-01,,Accessories,Foot Locker,284,"$5,228.43",934.83
+2024-10-16,west ,Apparel,Kohl's,280,"$5,222.50",1556.34
+2023-07-16,South,Street Footwear,Amazon,17,$942.24,447.67
+2024-08-01,Midwest,Athletic Footwear,Walmart,208,"$12,104.39",4979.19
+2024-10-25,Southeast,Street Footwear,Walmart,290,"$14,882.49",7631.53
+2023-06-05,West,Street Footwear,Kohl's,38,N/A,878.29
+2023-05-15,South,Athletic Footwear,Walmart,252,"$13,496.01",5361.55
+2023-03-24,West,Street Footwear,Kohl's,,"$10,607.39",4344.06
+2024-04-11,Northeast,Apparel,Kohl's,57,"$1,862.54",611.89
+2023-10-04,West,Apparel,Amazon,181,N/A,2323.55
+2023-09-06,South,Apparel,Walmart,381,"$17,940.30",5733.98
+2024-10-15,Northeast,Apparel,Amazon,343,"$15,534.71",5001.43
+2024-10-10,South,Apparel,Amazon,345,"$11,813.48",3876.22
+2024-03-12,South,Street Footwear,Kohl's,199,"$12,189.61",5787.15
+2023-12-19,Midwest,Apparel,Walmart,303,"$11,799.30",3839.09
+2023-01-15,WEST,Athletic Footwear,Kohl's,228,"$14,686.10",4981.33
+2023-09-19, Northeast,Street Footwear,Walmart,368,"$22,306.62",10747.28
+2023-07-25,Midwest,Athletic Footwear,Walmart,79,"$4,220.80",1432.75
+2023-07-04, West,Street Footwear,Foot Locker,125,"$7,318.09",3385.5
+2024-04-27,SOUTHEAST,Athletic Footwear,Foot Locker,318,"$22,528.64",7640.8
+2024-07-03,SOUTH,Accessories,Amazon,50,"$1,218.26",114.72
+2024-08-24,west ,Athletic Footwear,Kohl's,79,"$2,832.09",709.22
+2023-09-29,southeast ,Athletic Footwear,Amazon,224,"$16,192.20",6093.93
+2023-04-06,Midwest,Athletic Footwear,Kohl's,384,"$25,008.52",12565.14
+2024-12-28,Northeast,Apparel,Foot Locker,158,"$6,119.77",2185.76
+2024-06-07,Midwest,Athletic Footwear,Walmart,276,"$19,771.16",9299.16
+2024-12-09,WEST,Accessories,Walmart,358,"$3,723.06",801.38
+2023-11-10,West,Athletic Footwear,Amazon,365,N/A,10313.65
+2023-05-29,Midwest,Apparel,Walmart,332,"$15,426.42",6635.58
+2024-03-16,Southeast,Athletic Footwear,Kohl's,111,"$6,676.78",2221.67
+2023-02-12,West,Street Footwear,Foot Locker,255,"$14,428.13",7739.09
+2024-03-27,Midwest,Athletic Footwear,Walmart,126,"$6,912.70",1721.75
+2024-08-18,West,Street Footwear,Foot Locker,239,"$7,168.78",2994.89
+2023-04-06,SOUTHEAST,Accessories,Foot Locker,10,$252.57,59.23
+2023-01-11,Northeast,Street Footwear,Walmart,,"$11,951.51",5705.47
+2023-07-14,,Athletic Footwear,Foot Locker,68,"$4,825.38",2285.5
+2024-10-06, West,Street Footwear,Amazon,79,"$2,750.62",733.81
+2023-05-01,West,Street Footwear,Amazon,161,"$9,204.18",3277.17
+2024-03-03,West,Street Footwear,Amazon,283,"$12,826.90",7303.74
+2024-07-02, West,Apparel,Amazon,265,"$6,046.47",1455.4
+2024-09-07,West,Athletic Footwear,Kohl's,56,"$1,605.62",638.52
+2023-06-24,West,Athletic Footwear,Kohl's,286,"$15,443.07",3793.67
+2023-11-19, Midwest,Athletic Footwear,Foot Locker,295,"$22,325.53",6958.39
+2024-01-15,MIDWEST,Apparel,Foot Locker,281,"$11,433.91",2801.64
+2024-02-24,West,Athletic Footwear,Kohl's,145,"$10,720.19",3230.05
+2024-11-12,Northeast,Apparel,Kohl's,60,"$2,179.87",1106.3
+2024-05-15,West,Athletic Footwear,Foot Locker,53,"$3,581.30",814.54
+2023-04-30,WEST,Apparel,Foot Locker,84,"$3,098.47",1315.36
+2023-12-07, South,Athletic Footwear,Foot Locker,264,"$18,626.54",8209.06
+2023-10-24, South,Apparel,Foot Locker,22,$795.87,248.25
+2024-09-29, Northeast,Street Footwear,Foot Locker,382,"$21,646.38",10293.44
+2023-03-09,South,Street Footwear,Foot Locker,279,"$16,646.34",5553.46
+2023-03-24,South,Athletic Footwear,Kohl's,247,"$14,848.81",5334.41
+2024-04-25, West,Street Footwear,Amazon,150,"$9,148.04",4480.15
+2023-10-01,South,Street Footwear,Foot Locker,329,"$16,803.04",8320.62
+2024-08-18,Northeast,Athletic Footwear,Kohl's,,"$28,079.20",13274.98
+2023-08-15,Northeast,Street Footwear,Amazon,,"$12,162.26",5968.61
+2023-03-12, South,Street Footwear,Walmart,191,"$12,195.66",3639.29
+2023-11-16,West,Accessories,Foot Locker,51,"$1,218.38",160.99
+2023-04-05,South,Athletic Footwear,Foot Locker,75,"$5,420.88",1895.55
+2024-04-09,West,Apparel,Kohl's,210,"$9,885.01",3077.15
+2023-02-26,midwest ,Street Footwear,Walmart,323,"$16,507.79",7095.6
+2024-12-15,Northeast,Street Footwear,Foot Locker,218,"$10,244.45",3891.38
+2023-12-16,SOUTH,Apparel,Amazon,23,$924.70,268.59
+2023-03-15,West,Street Footwear,Walmart,119,"$5,723.19",3082.95
+2023-03-05,South,Athletic Footwear,Walmart,347,"$26,435.21",12615.37
+2024-01-12,West,Apparel,Amazon,236,"$11,298.83",3711.0
+2023-03-07,South,Apparel,Walmart,232,"$10,439.64",3796.46
+2024-03-12,Northeast,Accessories,Kohl's,342,"$8,793.88",2198.26
+2024-08-19,Northeast,Street Footwear,Amazon,290,"$18,283.05",10715.67
+2024-12-07,West,Street Footwear,Kohl's,203,"$6,128.45",2803.23
+2023-06-14,West,Athletic Footwear,?,99,"$6,639.18",2313.58
+2024-08-05,northeast ,Street Footwear,Walmart,306,"$13,630.39",6057.71
+2024-06-04,Southeast,Street Footwear,Walmart,105,"$5,077.08",1697.87
+2024-10-21,Midwest,Athletic Footwear,Walmart,370,"$27,817.85",7816.93
+2023-10-06,Northeast,Street Footwear,Foot Locker,12,$776.52,378.24
+2024-08-30,Southeast,Athletic Footwear,Foot Locker,116,N/A,3570.42
+2023-12-08,West,Street Footwear,Kohl's,20,$906.21,340.13
+2023-11-09,South,Athletic Footwear,Amazon,183,"$11,042.09",5327.3
+2023-06-21,West,Apparel,Amazon,48,"$2,223.07",694.23
+2023-04-02,west ,Apparel,Foot Locker,106,"$5,017.33",2144.43
+2023-06-14, South,Accessories,Walmart,307,"$6,796.67",1294.06
+2024-11-19,Southeast,Accessories,Amazon,240,"$6,109.63",2080.75
+2023-01-19, West,Street Footwear,Walmart,168,"$9,275.49",3918.86
+2023-04-21,South,Athletic Footwear,Kohl's,263,"$13,801.21",4458.48
+2023-05-13,WEST,Street Footwear,Foot Locker,345,"$16,238.70",6918.56
+2023-05-12,,Athletic Footwear,Kohl's,8,$613.65,213.73
+2023-04-17,Northeast,Accessories,Kohl's,310,"$7,332.74",1236.86
+2024-12-10,Northeast,Athletic Footwear,Kohl's,335,"$24,944.74",11648.68
+2024-07-05, West,Street Footwear,Kohl's,105,"$3,489.44",1638.0
+2024-11-20,southeast ,Athletic Footwear,Foot Locker,11,$793.55,282.39
+2024-06-09,Northeast,Athletic Footwear,Foot Locker,378,"$22,551.63",9958.26
+2023-09-06,Southeast,Apparel,Kohl's,255,"$10,783.87",3874.69
+2024-06-28,MIDWEST,Street Footwear,Foot Locker,369,"$20,051.21",6039.02
+2024-08-04,South,Apparel,Kohl's,206,"$7,059.62",2144.05
+2024-09-09,South,Athletic Footwear,Amazon,279,"$18,039.58",3066.94
+2023-06-07,South,Street Footwear,Foot Locker,258,"$15,460.60",6013.39
+2024-07-20,West,Apparel,Kohl's,185,"$3,602.91",989.86
+2023-06-28,west ,Street Footwear,Walmart,91,"$5,187.37",2239.5
+2023-11-28,West,Athletic Footwear,Walmart,131,"$10,029.84",4700.52
+2024-04-28,Northeast,Street Footwear,?,137,"$8,794.62",3536.96
+2023-07-23,South,Street Footwear,Foot Locker,343,"$15,617.18",9461.84
+2024-10-28,West,Street Footwear,Walmart,67,"$2,373.91",915.69
+2023-11-25,Southeast,Apparel,Kohl's,29,"$1,267.12",385.44
+2023-02-07,West,Apparel,Kohl's,213,"$9,383.25",2647.28
+2024-02-15,Midwest,Street Footwear,Walmart,275,"$14,183.58",7500.31
+2023-08-18,Midwest,Street Footwear,Foot Locker,284,"$16,019.23",9111.48
+2023-10-31,South,Street Footwear,Kohl's,255,"$16,066.90",5765.82
+2024-02-20,Northeast,Street Footwear,Walmart,99,"$4,919.32",2635.8
+2024-05-15,Southeast,Street Footwear,Walmart,131,"$7,440.87",2882.95
+2024-03-16,South,Street Footwear,Amazon,,"$12,736.89",4778.7
+2024-05-11,South,Street Footwear,Kohl's,271,"$12,713.79",4549.17
+2023-05-20,West,Street Footwear,Walmart,259,"$16,258.70",7108.85
+2024-08-22,West,Apparel,Kohl's,41,$869.64,240.5
+2023-06-06,west ,Athletic Footwear,Amazon,20,"$1,071.45",244.61
+2023-12-15,South,Apparel,Amazon,192,"$6,362.88",2195.07
+2023-06-28,midwest ,Athletic Footwear,Foot Locker,284,"$17,442.67",6646.02
+2024-06-09,West,Apparel,Foot Locker,209,"$5,275.39",1641.44
+2023-01-03,West,Apparel,Walmart,238,"$10,250.19",3915.88
+2023-11-30,west ,Street Footwear,Amazon,69,"$3,879.04",1651.45
+2024-03-26,southeast ,Street Footwear,Walmart,378,"$22,923.30",10802.56
+2023-10-28,West,Apparel,Foot Locker,68,"$3,010.41",972.67
+2023-09-27,South,Apparel,Kohl's,31,"$1,475.62",584.78
+2024-03-16,Southeast,Athletic Footwear,Kohl's,111,"$6,676.78",2221.67
+2024-08-08, Northeast,Athletic Footwear,Kohl's,392,"$20,494.44",6590.37
+2023-08-11,Northeast,Street Footwear,Amazon,305,"$15,986.10",7333.81
+2023-05-17,West,Athletic Footwear,Kohl's,301,"$23,271.40",9349.22
+2024-06-15,South,Athletic Footwear,Amazon,212,"$14,549.12",4847.0
+2024-03-10,West,Accessories,Foot Locker,351,"$7,586.34",1510.96
+2024-06-26,west ,Athletic Footwear,Walmart,359,"$14,127.79",6660.19
+2023-05-28, Midwest,Apparel,Amazon,51,"$2,359.45",689.12
+2024-05-11,West,Street Footwear,Walmart,179,"$7,941.18",3200.68
+2023-12-09,South,Accessories,Foot Locker,281,"$7,273.82",1541.12
+2023-03-03,Midwest,Apparel,Walmart,58,"$2,245.60",483.82
+2023-05-25,southeast ,Athletic Footwear,Kohl's,73,"$4,559.72",1525.47
+2023-10-16,Southeast,Athletic Footwear,Walmart,187,"$10,657.43",3042.94
+2023-10-16,Northeast,Apparel,Foot Locker,99,"$4,000.22",944.39
+2023-04-10,west ,Street Footwear,Walmart,391,"$21,152.66",10205.61
+2024-05-20,south ,Street Footwear,?,138,"$6,597.78",2860.48
+2023-12-31,Southeast,Athletic Footwear,Amazon,269,"$19,955.69",10304.28
+2023-10-31,South,Street Footwear,Kohl's,255,"$16,066.90",5765.82
+2023-05-05,Midwest,Street Footwear,Foot Locker,335,"$19,112.58",7658.67
+2024-02-23,West,Street Footwear,Kohl's,117,"$6,481.42",2931.66
+2024-04-29,Midwest,Athletic Footwear,Walmart,,"$7,932.35",3375.78
+2023-03-21,West,Accessories,?,77,"$1,465.97",363.01
+2024-07-14,South,Apparel,Kohl's,262,"$10,638.28",4734.42
+2024-12-01,South,Athletic Footwear,Kohl's,47,"$2,588.86",832.85
+2024-10-25,Midwest,Street Footwear,Foot Locker,113,"$5,001.11",2053.74
+2023-02-10,Southeast,Street Footwear,Amazon,39,"$1,818.72",716.11
+2024-09-18,West,Apparel,Foot Locker,275,"$6,551.09",2934.77
+2024-01-14,Northeast,Athletic Footwear,?,49,"$3,077.39",1320.92
+2023-07-12,West,Apparel,Kohl's,338,"$13,636.03",4493.02
+2023-07-18,Midwest,Street Footwear,Kohl's,218,"$13,492.63",7140.78
+2024-01-29,northeast ,Athletic Footwear,Kohl's,36,"$2,664.48",1206.9
+2023-07-28,Northeast,Street Footwear,Amazon,119,"$6,982.71",2663.94
+2023-08-29,West,Street Footwear,Kohl's,227,"$11,852.00",4320.51
+2024-03-30,Northeast,Accessories,Amazon,54,"$1,126.39",160.71
+2023-06-06,SOUTH,Apparel,Walmart,180,"$7,654.66",2695.86
+2024-05-14,South,Street Footwear,Amazon,105,"$5,844.21",2429.64
+2023-07-06, South,Apparel,Kohl's,371,"$15,224.09",5124.32
+2024-12-09,West,Apparel,Walmart,33,N/A,400.84
+2024-09-22,,Street Footwear,Foot Locker,10,$316.03,163.37
+2024-04-20,west ,Street Footwear,Amazon,21,"$1,066.07",457.22
+2024-09-16,Southeast,Apparel,Amazon,,"$7,796.38",3042.59
+2023-02-05,WEST,Street Footwear,Foot Locker,72,"$3,826.99",1552.73
+2023-07-01,west ,Apparel,Foot Locker,216,"$7,495.12",3710.83
+2023-10-27,South,Athletic Footwear,Foot Locker,162,"$11,297.00",4957.29
+2024-01-10,West,Street Footwear,Amazon,311,"$17,391.22",8892.4
+2023-04-03,West,Street Footwear,Amazon,137,"$7,601.96",3569.97
+2023-03-12, South,Street Footwear,Walmart,191,"$12,195.66",3639.29
+2023-01-04,Northeast,Street Footwear,Amazon,322,"$20,660.45",8276.59
+2023-09-22,South,Athletic Footwear,Kohl's,397,"$28,548.26",14128.89
+2023-10-03,South,Street Footwear,Amazon,358,"$20,768.35",9505.01
+2024-12-25,WEST,Athletic Footwear,Foot Locker,363,"$11,505.58",3966.34
+2023-08-07,Midwest,Athletic Footwear,Kohl's,127,"$6,730.75",2315.13
+2024-08-08,south ,Street Footwear,Amazon,342,"$19,306.74",9595.75
+2024-08-13,northeast ,Athletic Footwear,Kohl's,173,"$12,972.93",5246.48
+2023-05-26,SOUTHEAST,Athletic Footwear,Kohl's,294,"$19,679.99",7634.0
+2024-04-15,West,Street Footwear,Amazon,239,"$14,307.85",5469.96
+2023-10-20,South,Street Footwear,Foot Locker,369,"$16,865.54",6683.78
+2024-05-09,South,Street Footwear,Walmart,91,"$5,535.81",2393.59
+2024-07-02,West,Accessories,Kohl's,298,"$4,002.81",313.26
+2024-07-01,MIDWEST,Apparel,Foot Locker,162,"$7,341.13",2759.76
+2024-09-08,west ,Apparel,Walmart,283,"$6,350.62",1135.08
+2023-06-24,South,Athletic Footwear,Amazon,226,"$16,886.01",4743.38
+2024-03-19,Southeast,Street Footwear,Foot Locker,34,"$1,996.19",995.23
+2023-03-19,Midwest,Street Footwear,Amazon,292,"$16,298.00",5110.99
+2024-01-29,Midwest,Accessories,Kohl's,128,N/A,-385.36
+2023-11-29, South,Street Footwear,Kohl's,363,"$17,071.81",7917.33
+2024-08-25,SOUTHEAST,Athletic Footwear,Kohl's,146,"$8,382.26",2179.8
+2023-10-02,Southeast,Athletic Footwear,Foot Locker,53,"$2,855.06",1305.46
+2024-01-04,West,Street Footwear,Amazon,319,N/A,4869.98
+2024-11-29,Northeast,Street Footwear,Kohl's,107,"$4,784.79",1117.25
+2023-11-14,Northeast,Athletic Footwear,Foot Locker,,"$15,680.12",6348.56
+2024-10-05,Midwest,Street Footwear,Kohl's,41,"$1,844.36",1080.49
+2024-04-10, West,Apparel,Kohl's,325,"$12,994.03",3695.58
+2023-10-02,West,Street Footwear,Kohl's,212,"$10,557.59",6234.56
+2024-07-18, Northeast,Athletic Footwear,Walmart,40,"$2,902.69",1242.92
+2024-05-14,West,Apparel,Amazon,266,"$8,881.13",3599.72
+2024-11-21,South,Apparel,Kohl's,378,"$12,702.10",6591.98
+2023-12-16,Northeast,Apparel,Kohl's,124,"$5,096.85",1619.51
+2024-02-25,West,Athletic Footwear,?,206,"$14,723.12",5374.24
+2024-08-09,West,Accessories,Kohl's,222,"$2,273.23",194.83
+2023-04-11,Northeast,Street Footwear,Walmart,25,"$1,478.14",499.92
+2024-09-15,West,Apparel,Kohl's,311,"$7,036.03",1634.06
+2024-08-04,West,Apparel,Foot Locker,130,"$2,370.45",399.22
+2024-05-09,Midwest,Street Footwear,Amazon,148,"$8,756.39",2761.76
+2023-11-21,South,Accessories,Amazon,109,"$2,584.33",544.9
+2023-03-06,MIDWEST,Athletic Footwear,Amazon,45,"$3,288.00",1133.96
+2024-01-16,Midwest,Apparel,Foot Locker,239,"$8,183.67",2461.87
+2024-03-06,West,Athletic Footwear,Walmart,156,"$9,983.72",5160.31
+2023-08-13,Southeast,Street Footwear,Amazon,199,"$10,163.49",6512.42
+2024-10-07,South,Athletic Footwear,Foot Locker,278,"$20,953.30",9157.46
+2024-04-28,Midwest,Apparel,Walmart,293,"$13,140.55",2993.81
+2023-11-08,Southeast,Street Footwear,Walmart,135,"$7,060.19",2944.47
+2023-07-24,SOUTHEAST,Apparel,Kohl's,32,"$1,322.43",304.63
+2023-01-16,South,Street Footwear,Walmart,20,"$1,055.96",557.35
+2023-04-05,WEST,Street Footwear,Foot Locker,77,"$4,949.49",1521.83
+2023-06-02,Southeast,Street Footwear,Walmart,161,"$9,333.73",3249.23
+2024-02-18, Midwest,Athletic Footwear,Walmart,28,"$1,740.69",553.82
+2024-04-26,West,Street Footwear,Walmart,335,"$16,796.33",8173.43
+2024-01-27,Southeast,Athletic Footwear,Amazon,236,"$16,909.05",6192.44
+2023-06-18,South,Street Footwear,Amazon,128,"$6,412.70",2726.19
+2023-08-08,South,Street Footwear,Foot Locker,155,"$10,055.75",4313.82
+2023-09-10,West,Athletic Footwear,Walmart,132,"$10,066.76",3988.67
+2024-09-08, Northeast,Street Footwear,Walmart,213,"$10,649.16",3333.26
+2024-11-08,West,Accessories,Amazon,342,"$3,443.77",430.48
+2024-04-06,Northeast,Street Footwear,Foot Locker,147,"$7,151.50",2901.14
+2024-12-08,South,Apparel,Foot Locker,373,"$14,590.95",5603.11
+2024-10-26,West,Street Footwear,Foot Locker,365,"$12,437.41",5829.76
+2024-09-05,South,Accessories,Foot Locker,159,"$3,499.55",242.96
+2023-01-31,South,Street Footwear,Kohl's,181,"$11,745.32",4667.37
+2024-11-20,South,Street Footwear,Amazon,156,"$10,087.12",3388.1
+2023-08-15,Midwest,Athletic Footwear,Walmart,57,"$3,824.68",1460.73
+2024-08-01,MIDWEST,Apparel,Amazon,47,"$2,188.42",583.79
+2024-02-21,,Apparel,Walmart,162,N/A,1485.73
+2024-10-02,West,Street Footwear,Kohl's,390,"$11,923.87",5629.04
+2024-04-28,Midwest,Apparel,Walmart,293,"$13,140.55",2993.81
+2024-11-25,West,Athletic Footwear,Kohl's,297,"$11,929.31",3976.92
+2024-03-20,Midwest,Athletic Footwear,Amazon,328,"$24,861.47",9500.98
+2023-10-14,South,Athletic Footwear,Kohl's,366,"$23,703.02",7105.46
+2024-07-01,midwest ,Apparel,Kohl's,171,"$6,442.35",2712.99
+2024-03-28,,Street Footwear,Kohl's,140,"$8,940.16",2755.21
+2024-02-27,South,Street Footwear,Kohl's,244,"$11,977.75",5506.17
+2023-10-23,southeast ,Apparel,Foot Locker,245,"$10,272.21",3028.54
+2024-08-31, South,Apparel,Foot Locker,44,"$1,454.41",272.86
+2024-05-08,West,Street Footwear,Walmart,23,"$1,502.72",679.85
+2024-11-15,Northeast,Apparel,Walmart,108,"$4,968.19",1750.44
+2024-04-28,Northeast,Athletic Footwear,Foot Locker,301,"$21,143.42",7191.93
+2024-11-04,West,Athletic Footwear,Amazon,118,"$4,871.47",1976.8
+2023-02-14,Northeast,Athletic Footwear,Walmart,186,"$10,522.37",4094.22
+2024-10-23,West,Street Footwear,Amazon,314,"$9,050.50",4836.78
+2024-09-28,Northeast,Accessories,Walmart,379,"$7,005.58",1281.61
+2023-01-04,Midwest,Athletic Footwear,Foot Locker,259,"$17,874.42",6846.05
+2024-12-21,SOUTH,Athletic Footwear,Walmart,,"$21,065.11",7501.31
+2024-08-18, South,Street Footwear,Amazon,348,"$20,077.38",10387.24
+2023-08-12,West,Street Footwear,Kohl's,172,"$10,738.96",5642.12
+2024-04-12,Northeast,Athletic Footwear,Foot Locker,61,"$4,345.04",2571.49
+2023-09-17,WEST,Street Footwear,Walmart,61,"$3,077.98",1180.18
+2023-02-21,West,Apparel,Foot Locker,328,"$13,302.39",5884.67
+2023-11-29, South,Street Footwear,Kohl's,363,"$17,071.81",7917.33
+2024-07-11,West,Athletic Footwear,?,78,"$3,014.31",914.83
+2024-03-07,Northeast,Athletic Footwear,Amazon,390,N/A,11436.69
+2024-04-06,Northeast,Street Footwear,Foot Locker,147,"$7,151.50",2901.14
+2024-03-23,West,Athletic Footwear,Kohl's,129,"$9,401.76",3220.02
+2023-08-24,WEST,Street Footwear,Foot Locker,220,"$10,861.21",4842.94
+2023-05-07,NORTHEAST,Street Footwear,Foot Locker,213,"$10,036.34",3537.4
+2024-08-11,West,Apparel,Kohl's,180,"$3,959.71",1292.93
+2023-08-15,West,Apparel,Kohl's,222,"$8,404.85",2868.23
+2023-12-29,SOUTH,Street Footwear,Kohl's,318,"$19,657.27",8943.89
+2024-06-10,Midwest,Street Footwear,Walmart,286,"$14,029.41",9296.33
+2024-08-09,Northeast,Street Footwear,Walmart,359,"$16,817.02",10410.27
+2024-07-09,South,Street Footwear,Kohl's,48,"$2,550.24",1733.51
+2024-02-28,South,Street Footwear,Kohl's,110,"$5,418.79",2392.43
+2024-09-29,South,Apparel,Amazon,52,"$2,000.57",803.56
+2024-09-15,West,Street Footwear,Kohl's,272,"$8,221.05",4277.82
+2023-01-12,Southeast,Apparel,Amazon,384,"$15,769.72",4371.4
+2023-01-28,West,Athletic Footwear,Walmart,193,"$14,722.54",7899.98
+2024-10-13,South,Athletic Footwear,Kohl's,38,"$2,510.10",772.26
+2023-04-21,Midwest,Athletic Footwear,Foot Locker,134,"$7,786.80",3069.21
+2024-01-02,SOUTHEAST,Street Footwear,Amazon,283,"$18,201.96",9586.23
+2024-04-04,Midwest,Athletic Footwear,Walmart,,"$28,502.86",6947.26
+2024-12-27,West,Accessories,Amazon,30,$393.42,48.16
+2023-11-02,MIDWEST,Street Footwear,Amazon,315,"$14,424.72",7282.46
+2024-02-25,northeast ,Street Footwear,Kohl's,77,"$3,876.60",1974.02
+2023-12-23,Northeast,Athletic Footwear,Foot Locker,,"$15,429.35",4036.57
+2024-05-21,south ,Athletic Footwear,Amazon,290,"$15,634.72",4843.59
+2024-04-03,West,Athletic Footwear,Foot Locker,67,"$3,588.38",1713.05
+2024-06-25,Northeast,Apparel,Kohl's,394,"$17,688.70",8369.26
+2023-12-12,SOUTH,Apparel,Foot Locker,292,"$11,050.02",4168.56
+2023-03-12, Northeast,Street Footwear,Kohl's,164,"$8,349.97",4192.83
+2023-08-12,west ,Street Footwear,Kohl's,384,"$24,670.24",9545.12
+2024-04-25,Southeast,Street Footwear,Amazon,,"$5,546.54",2696.52
+2024-10-16,West,Street Footwear,Kohl's,240,"$6,067.15",2336.51
+2024-12-02,Northeast,Accessories,Walmart,,"$5,409.72",1229.68
+2023-07-03,South,Street Footwear,Kohl's,288,"$13,444.42",7563.74
+2023-08-05,West,Athletic Footwear,Amazon,379,"$24,059.63",7007.21
+2024-01-08,Northeast,Apparel,Walmart,111,"$3,958.36",1175.53
+2023-11-23,West,Street Footwear,Amazon,304,"$13,731.37",4936.72
+2024-12-22,South,Accessories,Kohl's,254,"$5,828.87",538.08
+2023-04-20,West,Apparel,Kohl's,244,"$9,640.73",2595.02
+2023-10-09,South,Apparel,Walmart,301,"$13,362.47",3876.56
+2023-05-21,,Athletic Footwear,Kohl's,5,$345.93,119.55
+2023-05-21,WEST,Athletic Footwear,Foot Locker,33,"$2,282.22",973.75
+2024-11-03,Southeast,Street Footwear,Amazon,107,"$5,752.34",2565.47
+2024-02-27,Southeast,Athletic Footwear,Kohl's,173,"$12,488.18",5151.58
+2024-07-03,southeast ,Accessories,Walmart,378,"$7,427.81",1676.38
+2023-03-21,West,Street Footwear,Kohl's,143,"$6,802.59",2326.65
+2023-08-12,Southeast,Accessories,Kohl's,67,"$1,563.28",358.1
+2024-08-14,West,Street Footwear,Amazon,234,"$8,083.50",3749.55
+2023-06-29,Northeast,Street Footwear,Walmart,257,"$12,247.20",5233.09
+2023-02-13,Southeast,Apparel,Kohl's,214,"$9,510.69",3797.56
+2023-12-07,Northeast,Athletic Footwear,Amazon,236,"$14,892.85",6248.9
+2023-01-11,South,Accessories,Walmart,220,"$5,545.29",983.61
+2024-10-01,Midwest,Athletic Footwear,Walmart,34,"$1,831.52",545.15
+2023-12-08,Midwest,Accessories,Amazon,63,"$1,254.47",-150.54
+2023-07-24,Northeast,Street Footwear,Foot Locker,325,"$14,944.39",5156.66
+2023-05-25,West,Athletic Footwear,Kohl's,132,"$9,917.86",3419.98
+2024-07-09,,Athletic Footwear,Walmart,25,"$1,388.18",662.45
+2024-09-24,,Street Footwear,Kohl's,172,"$9,051.15",3986.1
+2023-11-13,Southeast,Accessories,Foot Locker,134,"$3,397.55",329.39
+2023-01-20,West,Street Footwear,Kohl's,313,"$18,372.69",8832.19
+2024-02-08,South,Street Footwear,Kohl's,244,"$16,033.84",5724.25
+2023-06-22,midwest ,Athletic Footwear,Foot Locker,173,"$11,512.21",4995.99
+2024-10-28,Midwest,Athletic Footwear,Kohl's,168,"$11,687.32",4687.05
+2024-12-05,West,Street Footwear,Amazon,,"$8,156.89",5037.42
+2023-06-07,Northeast,Street Footwear,Kohl's,210,"$10,088.85",5695.91
+2023-05-27,south ,Apparel,Foot Locker,,"$8,933.51",3548.37
+2023-04-11,West,Accessories,Kohl's,204,"$4,374.67",736.07
+2023-10-28,West,Apparel,Foot Locker,68,"$3,010.41",972.67
+2024-09-10,Northeast,Athletic Footwear,Amazon,275,"$18,496.22",6098.12
+2024-12-26,Northeast,Street Footwear,Foot Locker,316,"$18,310.31",7463.18
+2023-06-09,West,Street Footwear,Walmart,68,"$3,888.73",1814.75
+2023-03-08,Northeast,Athletic Footwear,Walmart,50,"$3,291.72",723.28
+2024-04-28,,Athletic Footwear,Kohl's,303,"$22,946.58",12361.99
+2023-04-26,Southeast,Athletic Footwear,Foot Locker,106,"$5,846.42",2789.94
+2024-03-06,West,Accessories,Amazon,53,"$1,332.95",262.8
+2023-08-08, Northeast,Apparel,Foot Locker,320,"$13,652.32",3971.84
+2023-09-11,WEST,Accessories,Walmart,32,$709.34,108.62
+2023-03-12,west ,Athletic Footwear,Kohl's,323,"$20,938.29",8564.8
+2024-11-20,Midwest,Athletic Footwear,Foot Locker,204,"$12,295.72",4604.97
+2023-09-21,South,Street Footwear,Kohl's,247,"$15,921.36",4820.41
+2024-12-07,West,Apparel,Walmart,28,$522.51,59.43
+2023-12-26,Midwest,Street Footwear,Foot Locker,115,"$5,987.48",2326.29
+2023-10-03, West,Street Footwear,Kohl's,211,"$13,696.75",6384.76
+2023-05-04,,Street Footwear,Kohl's,276,"$17,135.44",10880.77
+2023-07-09,Northeast,Apparel,Walmart,167,"$6,291.32",2163.83
+2023-04-09,west ,Accessories,Walmart,185,"$4,563.56",551.49
+2024-04-28,Southeast,Street Footwear,Amazon,27,"$1,387.12",473.36
+2024-04-14,Northeast,Athletic Footwear,Foot Locker,314,"$21,529.45",8796.2
+2024-07-20,West,Athletic Footwear,Walmart,141,"$5,158.71",2467.85
+2024-09-17,West,Athletic Footwear,Kohl's,297,"$11,130.20",4191.48
+2024-08-18,Southeast,Street Footwear,Foot Locker,214,"$12,023.58",6720.42
+2023-03-25,West,Apparel,Foot Locker,,"$13,483.92",5505.01
+2024-01-23,West,Apparel,Kohl's,244,"$10,189.53",3363.05
+2023-01-06,MIDWEST,Street Footwear,Amazon,345,"$19,282.60",13079.54
+2023-02-15,Midwest,Apparel,Kohl's,,"$5,448.13",2370.02
+2024-06-16,South,Street Footwear,Foot Locker,270,"$13,369.25",7221.72
+2024-05-13,West,Apparel,Walmart,174,"$8,202.15",2588.43
+2023-10-21,northeast ,Apparel,Foot Locker,173,"$7,804.94",3293.79
+2024-11-23,Midwest,Street Footwear,Amazon,112,"$5,076.67",2744.89
+2024-10-18,Northeast,Accessories,Foot Locker,187,"$4,790.24",1551.03
+2023-08-12,Northeast,Apparel,Walmart,,"$10,537.83",3459.35
+2023-04-23,west ,Street Footwear,Kohl's,308,"$19,546.78",11053.21
+2023-03-01,west ,Apparel,?,41,"$1,921.77",731.82
+2023-01-29,South,Street Footwear,Walmart,28,"$1,844.79",674.99
+2023-10-04,Midwest,Street Footwear,?,314,"$17,514.85",9548.65
+2024-03-10,West,Apparel,Walmart,247,"$10,702.25",4606.29
+2024-10-21,South,Street Footwear,Foot Locker,337,"$18,086.61",10188.52
+2023-01-23,Northeast,Athletic Footwear,Amazon,37,"$2,003.87",735.84
+2023-02-27,Southeast,Street Footwear,Amazon,98,"$5,825.70",2433.03
+2024-11-24,South,Street Footwear,Foot Locker,336,"$17,750.60",6406.73
+2024-06-30,Southeast,Athletic Footwear,Walmart,71,"$4,437.49",1675.58
+2024-02-19,South,Apparel,Foot Locker,173,"$6,476.71",2180.37
+2024-09-24,Midwest,Apparel,Kohl's,274,"$12,757.48",2732.11
+2024-09-05,South,Accessories,Foot Locker,159,"$3,499.55",242.96
+2024-07-11,Northeast,Apparel,Walmart,160,"$5,915.46",2773.98
+2023-11-27,Northeast,Street Footwear,Amazon,293,"$14,825.59",4524.31
+2023-03-07,Northeast,Street Footwear,Foot Locker,9,$476.87,187.98
+2024-12-02, West,Street Footwear,Kohl's,87,"$2,868.73",1397.84
+2023-08-21,southeast ,Athletic Footwear,Amazon,36,"$2,381.09",852.96
+2024-09-24,South,Street Footwear,Amazon,230,"$12,141.19",5997.87
+2024-02-27,SOUTH,Accessories,Walmart,135,"$3,342.12",814.58
+2023-04-07,West,Athletic Footwear,Foot Locker,92,"$5,387.76",2009.7
+2023-08-08,Southeast,Accessories,Foot Locker,292,"$5,671.80",390.66
+2023-02-20,West,Athletic Footwear,Foot Locker,207,"$14,964.54",8343.93
+2024-06-29,southeast ,Apparel,Foot Locker,173,"$8,077.90",3772.67
+2024-03-23,Southeast,Street Footwear,Amazon,121,"$6,666.83",3440.17
+2023-06-04,northeast ,Apparel,Foot Locker,120,"$4,922.93",1302.78
+2024-01-31,South,Apparel,Foot Locker,213,"$10,080.73",2799.62
+2023-05-15,Northeast,Athletic Footwear,Kohl's,281,"$16,294.77",7158.96
+2023-09-07,Northeast,Athletic Footwear,Kohl's,133,"$8,905.05",2503.3
+2024-05-26,South,Apparel,Kohl's,90,"$4,235.88",1783.27
+2023-11-21,Northeast,Athletic Footwear,Amazon,168,"$9,145.70",3038.54
+2024-01-31,West,Athletic Footwear,Foot Locker,272,"$18,910.89",4752.5
+2023-08-18, South,Athletic Footwear,Foot Locker,167,"$12,917.04",5355.65
+2024-06-05,West,Athletic Footwear,Walmart,42,"$1,764.28",651.83
+2024-12-01,South,Athletic Footwear,Kohl's,47,"$2,588.86",832.85
+2023-08-31,Midwest,Street Footwear,Walmart,341,"$19,684.97",6162.65
+2023-09-05,South,Apparel,Kohl's,184,"$7,978.88",3684.65
+2024-09-30,West,Street Footwear,Foot Locker,369,"$9,074.40",3889.67
+2023-11-22,West,Athletic Footwear,Amazon,230,"$13,676.44",2971.84
+2024-10-07,Southeast,Athletic Footwear,Kohl's,304,"$20,852.03",7514.19
+2023-03-01,South,Athletic Footwear,Amazon,207,"$12,358.74",4614.41
+2024-10-28,West,Apparel,Walmart,337,"$8,686.52",2391.8
+2023-10-02,Midwest,Street Footwear,Foot Locker,336,"$21,490.63",8190.21
+2023-03-12,West,Apparel,Walmart,299,"$13,047.27",5154.5
+2024-06-22,northeast ,Accessories,Walmart,41,$789.57,168.42
+2023-10-18,MIDWEST,Apparel,Kohl's,313,"$11,865.25",3514.39
+2023-01-23,Southeast,Athletic Footwear,Kohl's,320,"$18,856.87",7776.14
+2024-04-02,South,Street Footwear,Amazon,11,$609.69,315.91
+2023-05-11,Southeast,Street Footwear,Kohl's,143,"$7,741.85",3370.13
+2023-06-06,South,Street Footwear,Amazon,150,"$6,714.85",2642.8
+2024-01-18,South,Street Footwear,Walmart,281,"$14,450.22",7943.78
+2024-07-21,Midwest,Athletic Footwear,Kohl's,330,"$23,327.29",6271.74
+2023-09-28,west ,Athletic Footwear,Kohl's,32,"$1,965.94",456.47
+2023-10-10,South,Athletic Footwear,Walmart,92,"$6,878.98",2371.21
+2023-02-10,Northeast,Street Footwear,Foot Locker,197,"$9,712.30",4859.65
+2024-01-06,South,Athletic Footwear,Foot Locker,282,"$19,968.92",6671.91
+2023-07-23,South,Street Footwear,Foot Locker,343,"$15,617.18",9461.84
+2024-06-20,West,Street Footwear,Walmart,,"$5,856.04",2679.89
+2023-08-29,West,Street Footwear,Kohl's,227,"$11,852.00",4320.51
+2024-11-16,South,Street Footwear,Walmart,30,"$1,546.70",634.41
+2023-08-10,Southeast,Apparel,Amazon,262,"$8,508.49",3801.61
+2023-04-29,Midwest,Street Footwear,Foot Locker,30,"$1,720.00",657.27
+2024-03-21,WEST,Athletic Footwear,Foot Locker,375,"$20,495.41",7882.71
+2024-04-07,SOUTH,Athletic Footwear,?,298,"$18,477.04",7622.21
+2023-10-05,Northeast,Street Footwear,Foot Locker,261,"$13,647.64",7223.0
+2023-03-25,northeast ,Street Footwear,Amazon,83,"$4,163.19",1969.29
+2024-06-25,South,Street Footwear,Walmart,164,"$8,641.35",3307.72
+2023-04-29,South,Athletic Footwear,Foot Locker,217,"$14,534.65",4754.11
+2023-01-27,Midwest,Apparel,Foot Locker,110,"$4,580.87",708.53
+2024-04-24,,Accessories,Kohl's,112,"$2,308.88",283.05
+2024-12-30,South,Apparel,Walmart,87,"$2,849.16",1471.49
+2024-01-14,South,Accessories,Amazon,115,"$3,034.05",559.19
+2024-09-15,West,Street Footwear,Kohl's,272,"$8,221.05",4277.82
+2024-06-26,west ,Athletic Footwear,Walmart,359,"$14,127.79",6660.19
+2024-12-07,West,Apparel,Walmart,28,$522.51,59.43
+2024-04-20,west ,Street Footwear,Amazon,21,"$1,066.07",457.22
+2023-06-30,Northeast,Athletic Footwear,Amazon,352,"$21,414.22",7497.66
+2024-08-01,Midwest,Street Footwear,Walmart,151,"$9,017.37",4818.76
+2023-12-30,West,Athletic Footwear,Walmart,83,"$5,054.84",2328.92
+2023-01-15,WEST,Athletic Footwear,Walmart,170,"$10,470.87",2908.97
+2024-11-20,southeast ,Athletic Footwear,Foot Locker,11,$793.55,282.39
+2024-02-04,South,Apparel,Walmart,273,"$12,242.63",3188.07
+2023-06-22,South,Street Footwear,Kohl's,365,"$18,171.44",10093.58
+2024-01-25,west ,Athletic Footwear,Kohl's,163,N/A,4203.31
+2024-12-24,South,Accessories,Kohl's,321,"$6,042.10",1477.71
+2023-08-27,South,Apparel,Foot Locker,19,$869.74,385.14
+2024-01-11,Northeast,Street Footwear,Foot Locker,130,"$6,340.25",3449.25
+2024-03-09,South,Athletic Footwear,Amazon,125,"$8,206.46",2848.76
+2023-04-22,Southeast,Street Footwear,Kohl's,360,"$22,457.28",10516.84
+2024-02-16,West,Accessories,Amazon,107,"$2,030.26",405.74
+2023-04-27,Southeast,Athletic Footwear,Kohl's,339,"$21,372.74",8102.64
+2024-09-08,West,Street Footwear,Amazon,134,"$4,780.22",3211.77
+2023-07-04,South,Apparel,Foot Locker,160,"$5,133.34",1623.57
+2024-10-21,Northeast,Street Footwear,Foot Locker,118,"$6,847.98",2866.3
+2024-05-11,West,Street Footwear,Walmart,179,"$7,941.18",3200.68
+2023-07-14,Midwest,Athletic Footwear,Walmart,128,"$7,703.93",2431.31
+2023-11-30,South,Apparel,Walmart,8,$376.59,172.28
+2024-05-08,Southeast,Athletic Footwear,Kohl's,8,$423.19,159.61
+2023-09-01,South,Apparel,Walmart,20,$937.85,170.32
+2023-12-29,Northeast,Street Footwear,Foot Locker,98,"$4,698.70",2205.88
+2023-07-15,,Street Footwear,Amazon,63,N/A,1480.58
+2024-08-17,West,Street Footwear,Amazon,128,"$4,601.17",2923.24
+2023-01-29,West,Apparel,?,351,"$15,814.19",7611.9
+2023-03-12, Northeast,Street Footwear,Kohl's,164,"$8,349.97",4192.83
+2024-08-24,West,Street Footwear,Foot Locker,68,"$2,183.79",1067.72
+2023-12-08,,Street Footwear,Foot Locker,390,"$20,240.06",7160.97
+2024-09-07,South,Street Footwear,Walmart,190,"$11,570.28",4724.02
+2024-11-17,,Athletic Footwear,Foot Locker,92,"$5,959.24",2445.26
+2024-06-17,SOUTH,Street Footwear,Walmart,363,"$23,076.22",9975.34
+2024-08-12,Midwest,Street Footwear,Kohl's,24,"$1,433.32",756.22
+2024-11-25,Northeast,Athletic Footwear,Kohl's,102,"$6,470.90",2850.04
+2024-01-18,West,Accessories,Amazon,36,$835.95,143.52
+2024-07-04,South,Accessories,Walmart,45,"$1,187.41",226.86
+2024-06-14,West,Apparel,Amazon,349,"$6,501.78",2706.66
+2024-06-14,West,Street Footwear,Kohl's,214,"$6,624.84",2344.29
+2024-10-04,South,Street Footwear,Amazon,124,"$7,110.36",3211.4
+2023-10-09,South,Apparel,Walmart,301,"$13,362.47",3876.56
+2024-04-27, West,Street Footwear,Foot Locker,263,"$16,567.24",6901.36
+2024-10-11,Midwest,Apparel,Amazon,,"$4,125.36",829.86
+2024-02-12,West,Street Footwear,Foot Locker,328,"$15,360.13",6607.86
+2024-08-15,northeast ,Street Footwear,Foot Locker,330,N/A,6264.74
+2023-03-06,West,Street Footwear,Foot Locker,194,"$12,297.42",5338.77
+2023-04-02, West,Street Footwear,Foot Locker,202,"$10,469.55",5033.93
+2023-11-21, West,Street Footwear,Kohl's,210,"$13,605.37",5671.15
+2024-06-02,South,Athletic Footwear,Kohl's,19,"$1,309.79",509.49
+2023-03-07,South,Apparel,Walmart,232,"$10,439.64",3796.46
+2023-11-14,West,Street Footwear,Walmart,171,"$7,758.91",2860.68
+2024-05-07,Northeast,Apparel,Kohl's,12,$461.36,182.5
+2024-01-18,South,Athletic Footwear,Walmart,87,"$4,858.69",1888.26
+2023-02-07,West,Athletic Footwear,Kohl's,23,"$1,311.54",678.56
+2023-02-08,South,Street Footwear,Walmart,156,"$9,695.12",4202.14
+2023-04-14,West,Athletic Footwear,Amazon,114,"$6,475.97",1892.6
+2024-09-10,Midwest,Street Footwear,Kohl's,48,"$2,126.09",1332.32
+2024-06-12,South,Street Footwear,Amazon,42,"$2,303.55",1124.97
+2024-08-02,West,Apparel,Walmart,250,"$6,086.72",1685.43
+2024-02-09,West,Apparel,Amazon,152,"$5,948.30",2083.9
+2024-03-17,Midwest,Athletic Footwear,Foot Locker,208,"$12,657.55",5595.37
+2023-09-09,south ,Accessories,Walmart,96,"$2,193.10",306.42
+2023-10-28,SOUTH,Apparel,Foot Locker,174,"$7,137.06",2375.81
+2023-02-07,West,Apparel,Kohl's,237,"$8,725.68",4307.34
+2024-07-28,South,Street Footwear,Walmart,68,"$4,366.44",2265.41
+2024-05-31, South,Apparel,Amazon,,"$6,262.83",2508.33
+2024-09-05,West,Street Footwear,Amazon,239,"$8,629.95",3149.33
+2024-10-30,Midwest,Accessories,Foot Locker,237,"$5,732.84",-687.94
+2023-09-23, West,Accessories,Kohl's,367,"$9,464.68",1516.59
+2024-08-18,MIDWEST,Accessories,Kohl's,17,$420.32,-50.44
+2023-11-14,Midwest,Apparel,Kohl's,163,"$5,755.71",1568.57
+2023-08-14,northeast ,Athletic Footwear,Foot Locker,321,"$19,813.69",9132.75
+2023-03-24,,Street Footwear,Amazon,357,"$16,411.16",8706.51
+2024-01-11,Northeast,Apparel,Walmart,128,"$5,990.05",2712.96
+2024-04-14, West,Athletic Footwear,Amazon,212,"$15,565.83",5258.59
+2023-09-29,Southeast,Apparel,Foot Locker,106,"$3,927.82",1630.27
+2024-02-04,MIDWEST,Apparel,Foot Locker,274,"$10,710.29",4231.64
+2023-06-07,Northeast,Street Footwear,Kohl's,210,"$10,088.85",5695.91
+2024-10-03, Northeast,Athletic Footwear,Amazon,17,"$1,159.89",428.54
+2023-02-02,Midwest,Athletic Footwear,Foot Locker,306,"$22,858.71",6872.42
+2024-04-15,west ,Accessories,Kohl's,192,"$4,336.14",827.02
+2024-09-24,Midwest,Apparel,Kohl's,274,"$12,757.48",2732.11
+2024-09-21,West,Athletic Footwear,Walmart,58,"$2,392.73",935.33
+2024-02-23,northeast ,Apparel,Foot Locker,218,"$9,242.30",3511.36
+2024-11-01,South,Street Footwear,Walmart,375,"$24,375.51",10175.02
+2023-01-03,Southeast,Athletic Footwear,Walmart,151,"$11,607.15",5380.09
+2023-12-07,,Athletic Footwear,Kohl's,362,"$19,997.96",8096.08
+2024-11-25,west ,Apparel,Foot Locker,208,"$4,003.83",1614.11
+2024-06-18,Southeast,Apparel,Walmart,188,"$8,684.53",3172.99
+2023-02-10,Midwest,Apparel,Foot Locker,272,N/A,4135.29
+2023-04-08,Southeast,Street Footwear,Kohl's,279,"$13,623.91",6001.18
+2023-04-08,,Street Footwear,Walmart,36,"$1,618.14",758.54
+2023-10-03,West,Street Footwear,Amazon,311,"$17,239.70",7115.71
