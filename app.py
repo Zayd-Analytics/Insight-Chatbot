@@ -1,4 +1,4 @@
-import builtins, csv, io, os, re, warnings
+import ast, builtins, csv, html, io, os, re, warnings
 import requests
 import numpy as np
 import pandas as pd
@@ -6,8 +6,9 @@ import plotly.express as px
 import streamlit as st
 
 INK, INDIGO, TEAL, AMBER, RED = "#14213D", "#3A4FD7", "#1B998B", "#F4A300", "#D64545"
+PUBLIC = os.environ.get("PUBLIC_DEMO") == "1"  # set on any shared deployment: switches AI mode off
 PAL = [INDIGO, TEAL, AMBER, "#7B5CD6", "#E56B9A", "#4DA3FF", "#8CB369", "#F08A4B"]
-KEYS = ["revenue", "sales", "profit", "amount", "income", "total", "price", "cost", "spend", "units", "quantity", "qty"]
+KEYS = ["revenue", "sales", "profit", "amount", "income", "total", "spend", "cost", "units", "quantity", "qty", "price"]
 
 st.set_page_config(page_title="InsightBot", page_icon="📈", layout="wide")
 px.defaults.template = "simple_white"
@@ -54,7 +55,10 @@ def load(name, raw):
         return pd.read_excel(io.BytesIO(raw), header=None)
     for enc in ("utf-8-sig", "latin-1"):
         try:
-            rows = list(csv.reader(io.StringIO(raw.decode(enc))))
+            text = raw.decode(enc)
+            head = "\n".join([x for x in text.splitlines() if x.strip()][:20])
+            sep = max(",;\t|", key=head.count)
+            rows = list(csv.reader(io.StringIO(text), delimiter=sep))
             break
         except Exception:
             rows = None
@@ -69,16 +73,18 @@ def clean(df):
     df.columns = [str(c).strip() for c in df.columns]
     df = df.dropna(how="all").dropna(axis=1, how="all")
     for c in df.select_dtypes(include=["object", "string"]).columns:
-        s = df[c].astype(str).str.strip()
+        s = df[c].dropna().astype(str).str.strip()
+        if s.empty or s.str.match(r"^0\d+$").any():
+            continue
         n = pd.to_numeric(s.str.replace(r"^\((.*)\)$", r"-\1", regex=True).str.replace(r"[$,€₹%\s]", "", regex=True), errors="coerce")
         if n.notna().mean() > 0.9:
-            df[c] = n
+            df[c] = n.reindex(df.index)
             continue
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")
             d = pd.to_datetime(s, errors="coerce")
         if d.notna().mean() > 0.9 and d.nunique() > 1:
-            df[c] = d
+            df[c] = d.reindex(df.index)
     return df
 
 
@@ -172,7 +178,8 @@ def kinds(df):
             cats.append(c)
         elif pd.api.types.is_numeric_dtype(s):
             idlike = re.search(r"(^|[\s_])(id|code|zip|pin|phone|index|no)($|[\s_])", c, re.I)
-            if not idlike and not (s.is_unique and s.dropna().mod(1).eq(0).all()):
+            counter = len(s) > 2 and s.is_unique and s.diff().dropna().eq(1).all() and not any(k in c.lower() for k in KEYS)
+            if not idlike and not counter and c.lower() != "year":
                 num.append(c)
         elif 1 < s.nunique() <= min(50, max(2, len(s) // 2)):
             cats.append(c)
@@ -338,16 +345,16 @@ def ask(q, df, m, cat, dtc, num, cats, ins, weak, sug):
     ql = q.lower()
     m = next((c for c in num if c.lower() in ql), m)
     cat = next((c for c in cats if c.lower() in ql), cat)
-    k = re.search(r"\d+", ql)
-    n = int(k.group()) if k else 5
-    if re.search(r"suggest|recommend|should|improve|action|advice", ql):
+    k = re.search(r"\b(?:top|bottom|best|worst)\s+(\d+)\b", ql)
+    n = int(k.group(1)) if k else 5
+    if re.search(r"\b(suggest\w*|recommend\w*|should|improv\w*|actions?|advice)\b", ql):
         return "Here is what I would do:\n\n" + "\n".join(f"{i + 1}. {s}" for i, s in enumerate(sug)), None
-    if re.search(r"weak|problem|risk|issue|danger", ql):
+    if re.search(r"\b(weak\w*|problems?|risks?|issues?|dangers?)\b", ql):
         return "Weak points I found:\n\n" + "\n".join(f"- {w}" for w in weak), None
-    if cat and re.search(r"worst|lowest|bottom|least|poor", ql):
+    if cat and re.search(r"\b(worst|lowest|bottom|least|poor\w*)\b", ql):
         g = df.groupby(cat)[m].sum().sort_values().head(n)
         return f"Bottom {len(g)} {cat} by {m}: " + ", ".join(f"**{i}** ({fmt(v)})" for i, v in g.items()), hbar(g, f"Bottom {cat} by {m}")
-    if cat and re.search(r"top|best|highest|most|leading", ql):
+    if cat and re.search(r"\b(top|best|highest|most|leading)\b", ql):
         g = df.groupby(cat)[m].sum().sort_values(ascending=False).head(n)
         return f"Top {len(g)} {cat} by {m}: " + ", ".join(f"**{i}** ({fmt(v)})" for i, v in g.items()), hbar(g, f"Top {cat} by {m}")
     if dtc and re.search(r"trend|over time|month|growth|season", ql):
@@ -355,6 +362,8 @@ def ask(q, df, m, cat, dtc, num, cats, ins, weak, sug):
         fig = px.area(x=t.index, y=t.values, title=f"{m} by month", labels={"x": "", "y": m})
         fig.update_traces(line_color=INDIGO, fillcolor="rgba(58,79,215,.15)")
         return f"Best month **{t.idxmax():%b %Y}**, weakest **{t.idxmin():%b %Y}**.", style(fig)
+    if re.search(r"\b(summary|summari[sz]e|overview)\b", ql):
+        return "\n".join(f"- {i}" for i in ins), None
     if re.search(r"missing|null|empty|quality", ql):
         ms = df.isna().sum()
         ms = ms[ms > 0]
@@ -363,7 +372,7 @@ def ask(q, df, m, cat, dtc, num, cats, ins, weak, sug):
         return next((i for i in ins if "correlation" in i), "No strong correlation with the main metric."), None
     if re.search(r"outlier|unusual|anomal", ql):
         return next((i for i in ins if "outlier" in i), "No outliers found by the IQR rule."), None
-    if re.search(r"total|sum|average|mean|median|how many|count", ql):
+    if re.search(r"\b(total|sum|average|mean|median|count)\b|how many", ql):
         return f"**{m}**: total {fmt(df[m].sum())}, average {fmt(df[m].mean())}, median {fmt(df[m].median())}, rows {len(df):,}.", None
     return ("I can answer questions like: *top 5 " + (cat or "category") + "*, *worst " + (cat or "category") +
             "*, *trend*, *total " + m + "*, *outliers*, *missing values*, *weak points*, *what should I do*."), None
@@ -371,7 +380,35 @@ def ask(q, df, m, cat, dtc, num, cats, ins, weak, sug):
 
 # ---------- AI brain: question -> pandas code -> real numbers -> plain-English answer ----------
 SAFE = {k: getattr(builtins, k) for k in "abs all any bool dict enumerate float int len list max min range round set sorted str sum tuple zip".split()}
-BAD = re.compile(r"\bimport\b|__|\bopen\(|\beval|\bexec|\bos\.|\bsys\.|subprocess|getattr|setattr|globals|locals|\binput\(|compile|read_\w+|to_(csv|excel|pickle|sql|json|parquet|clipboard)", re.I)
+PD_OK = set("to_datetime to_numeric cut qcut concat merge Series DataFrame Timestamp Timedelta DateOffset Grouper NA NaT isna notna unique crosstab pivot_table date_range Period".split())
+NP_OK = set("nan inf mean median std sum where round abs log log1p sqrt percentile maximum minimum select array isfinite isnan floor ceil".split())
+TO_OK = {"to_period", "to_timestamp", "to_frame", "to_list", "to_dict", "to_numeric", "to_datetime"}
+DENY = set("io os sys compat core lib util api eval query pipe format format_map dump dumps tofile save savez savetxt load loadtxt memmap system popen ctypes ctypeslib testing errors plot style".split())
+
+
+def bad_name(x):
+    return x.startswith(("_", "read_")) or (x.startswith("to_") and x not in TO_OK) or x in DENY
+
+
+def check_code(code):
+    """Allow-list for pd/np, deny-list elsewhere. Lowers risk; it is NOT a sandbox."""
+    tree = ast.parse(code)
+    bases = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Attribute):
+            if bad_name(node.attr):
+                raise ValueError("Blocked: the code tried something unsafe.")
+            if isinstance(node.value, ast.Name) and node.value.id in ("pd", "np"):
+                if node.attr not in (PD_OK if node.value.id == "pd" else NP_OK):
+                    raise ValueError("Blocked: that pandas/numpy function is not allowed.")
+                bases.add(node.value)
+    for node in ast.walk(tree):
+        if isinstance(node, (ast.Import, ast.ImportFrom, ast.While, ast.ClassDef)):
+            raise ValueError("Blocked: statement not allowed.")
+        if isinstance(node, ast.Name) and (node.id.startswith("_") or (node.id in ("pd", "np") and node not in bases)):
+            raise ValueError("Blocked: the code tried something unsafe.")
+        if isinstance(node, ast.Constant) and isinstance(node.value, str) and bad_name(node.value):
+            raise ValueError("Blocked: the code tried something unsafe.")
 
 
 def llm(system, user, cfg):
@@ -404,8 +441,7 @@ def get_code(raw):
 
 
 def run_code(code, df):
-    if BAD.search(code):
-        raise ValueError("Blocked: the code tried something unsafe.")
+    check_code(code)
     g = {"__builtins__": SAFE, "df": df.copy(), "pd": pd, "np": np}
     exec(code, g)
     if "result" not in g:
@@ -545,28 +581,33 @@ ins, weak, sug = analyse(df, m, cat, dtc, num)
 with st.sidebar:
     st.download_button("Download report (.md)", report(name, ins, weak, sug), "insightbot_report.md")
     st.subheader("AI brain")
-    prov = st.selectbox("Provider", ["Anthropic (Claude)", "Google Gemini (free tier)"])
-    ia = prov.startswith("A")
-    key = st.text_input("API key", type="password", value=os.environ.get("ANTHROPIC_API_KEY" if ia else "GEMINI_API_KEY", ""), key=f"k{ia}")
-    model = st.text_input("Model", "claude-haiku-5-5" if ia else "gemini-2.5-flash", key=f"m{ia}")
-    st.caption("Without a key, the bot still answers common questions in basic mode.")
+    key = prov = model = ""
+    if PUBLIC:
+        st.caption("Public demo: AI mode is off. Run it locally to use your own API key.")
+    else:
+        prov = st.selectbox("Provider", ["Anthropic (Claude)", "Google Gemini"])
+        ia = prov.startswith("A")
+        typed = st.text_input("API key", type="password", key=f"k{ia}")
+        key = typed or os.environ.get("ANTHROPIC_API_KEY" if ia else "GEMINI_API_KEY", "")
+        model = st.text_input("Model", "claude-haiku-5-5" if ia else "gemini-3.5-flash-lite", key=f"m{ia}")
+        st.caption("Without a key, the bot still answers common questions in basic mode.")
 cfg = (prov, key.strip(), model.strip()) if key.strip() else None
 
 miss = df.isna().mean().mean() * 100
 quality = max(0, 100 - miss - df.duplicated().mean() * 100)
 for col, (v, l) in zip(st.columns(4), [(f"{len(df):,}", f"rows in {name}"), (str(df.shape[1]), "columns"),
                                        (fmt(df[m].sum()), f"sum of {m}"), (f"{quality:.0f}%", "data quality")]):
-    col.markdown(f'<div class="kpi"><b>{v}</b><span>{l}</span></div>', unsafe_allow_html=True)
+    col.markdown(f'<div class="kpi"><b>{html.escape(v)}</b><span>{html.escape(l)}</span></div>', unsafe_allow_html=True)
 st.write("")
 
 ctx = context(df, m, cat, dtc, num, cats, dts, ins, weak, sug)
-b = lambda t: re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+b = lambda t: re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(str(t)))
 tc, t1, t2, t3, t4, t5, t6 = st.tabs(["Clean & EDA", "Charts", "Insights", "Weak points", "Suggestions", "Ask InsightBot", "Data"])
 
 with tc:
     for col, (v, l) in zip(st.columns(4), [(f"{cst['rows0']:,} to {cst['rows1']:,}", "rows (found, kept)"), (f"{cst['miss0']:,}", "missing cells found"),
                                            (f"{cst['dup']:,}", "duplicate rows removed"), (f"{cst['cols0']} to {cst['cols1']}", "columns (found, kept)")]):
-        col.markdown(f'<div class="kpi"><b>{v}</b><span>{l}</span></div>', unsafe_allow_html=True)
+        col.markdown(f'<div class="kpi"><b>{html.escape(v)}</b><span>{html.escape(l)}</span></div>', unsafe_allow_html=True)
     st.markdown("#### What I fixed")
     for ttl, txt in clog:
         st.markdown(f'<div class="row act"><b>{ttl}:</b> {b(txt)}</div>', unsafe_allow_html=True)
@@ -605,7 +646,7 @@ with t4:
     for x in sug:
         st.markdown(f'<div class="row act">{b(x)}</div>', unsafe_allow_html=True)
 with t5:
-    st.caption("AI mode is ON. Ask anything about your data." if cfg else "Basic mode. Add an API key in the sidebar to ask open-ended questions.")
+    st.caption("AI mode is ON. Ask anything about your data." if cfg else "Basic mode: ask about top or worst groups, trends, risks and totals.")
     if st.session_state.get("ds") != name:
         st.session_state.update(ds=name, hist=[])
     hist = st.session_state.setdefault("hist", [])
